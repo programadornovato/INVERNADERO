@@ -1,5 +1,11 @@
 # Invernadero inteligente con ESP32
 
+## 🎥 Video del proyecto
+
+[![Ver el video en YouTube](https://img.youtube.com/vi/GHuQ2vlgMy0/hqdefault.jpg)](https://www.youtube.com/watch?v=GHuQ2vlgMy0)
+
+👉 **[Ver el video en YouTube](https://www.youtube.com/watch?v=GHuQ2vlgMy0)**
+
 Proyecto del canal **Programador Novato**: un sistema de riego automático con ESP32 que revisa la humedad de la tierra, enciende una bomba de agua solo si hay agua en el depósito y se controla desde una página web.
 
 ## Funciones
